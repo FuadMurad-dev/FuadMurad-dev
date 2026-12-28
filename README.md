@@ -21,6 +21,8 @@ I am a Computer Engineering student at the **National Institute of Telecommunica
 ![VHDL](https://img.shields.io/badge/VHDL-543978?style=for-the-badge)
 ![PCB Design](https://img.shields.io/badge/PCB%20Design-006400?style=for-the-badge)
 
+---
+
 ## 💻 Programming Languages
 
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
